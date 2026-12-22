@@ -1,0 +1,8 @@
+# textos e arquivos do jogo original: nao publicar
+/original/
+/ferramentas/original/
+/saida/
+/ferramentas/saida/
+__pycache__/
+bin/
+obj/
