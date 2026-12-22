@@ -1,0 +1,1 @@
+# traducao-The_Warlock_of_Firetop_Mountain
