@@ -2,6 +2,8 @@
 
 Tradução não oficial, feita por fã, do jogo **The Warlock of Firetop Mountain** (Tin Man Games) para português do Brasil.
 
+> **Looking for another language?** This repository is only for Brazilian Portuguese. For **Français, Español, Deutsch** and **Português (Portugal)**, go to the **[multi-language translation](https://github.com/LucasGLGoncalves/multi_language_translation-The_Warlock_of_Firetop_Mountain)**.
+
 *[English below](#english): how to install, and how to translate the game into your own language.*
 
 ## O que está traduzido
@@ -25,6 +27,12 @@ O instalador confere a versão dos arquivos antes de mexer em qualquer coisa e g
 
 **Para voltar ao inglês**, use `desinstalar.bat`.
 
+## Outros idiomas
+
+Este repositório tem só o português do Brasil. Para jogar em francês, espanhol, alemão ou português de Portugal, use o [repositório multilíngue](https://github.com/LucasGLGoncalves/multi_language_translation-The_Warlock_of_Firetop_Mountain) (em inglês). Ele também inclui o português do Brasil e permite trocar de idioma quando quiser.
+
+Se você já instalou esta tradução, não precisa desinstalar: siga as instruções de lá. Depois disso, para voltar ao inglês, use o `ENGLISH-ORIGINAL.bat` do multilíngue em vez do `desinstalar.bat`.
+
 ## Problemas comuns
 
 | Mensagem ou situação | O que fazer |
@@ -41,7 +49,7 @@ Os textos ficam em [`traducao/pt-BR`](traducao/pt-BR) e também aceitam pull req
 
 ## Traduzir para outro idioma
 
-As instruções estão em inglês, na seção [Translate the game into your language](#translate-the-game-into-your-language).
+Antes de começar, veja se o seu idioma já está no [repositório multilíngue](https://github.com/LucasGLGoncalves/multi_language_translation-The_Warlock_of_Firetop_Mountain). Se não estiver, as instruções estão em inglês, na seção [Translate the game into your language](#translate-the-game-into-your-language).
 
 ---
 
@@ -51,7 +59,11 @@ Unofficial fan translation of **The Warlock of Firetop Mountain** (Tin Man Games
 
 **Install:** run the game once and close it, download this repository as a ZIP, extract it and run `instalar.bat`. **Uninstall:** run `desinstalar.bat`. Original files are backed up to `backup_traducao_ptbr` in the game folder.
 
+**Other languages:** French, Spanish, German and European Portuguese are in the [multi-language repository](https://github.com/LucasGLGoncalves/multi_language_translation-The_Warlock_of_Firetop_Mountain). It also includes Brazilian Portuguese and lets you switch languages at any time. If you already installed this translation, you do not need to uninstall it first. Afterwards, use `ENGLISH-ORIGINAL.bat` from that repository, not `desinstalar.bat`, to go back to English.
+
 ### Translate the game into your language
+
+To add a new language, please use the [multi-language repository](https://github.com/LucasGLGoncalves/multi_language_translation-The_Warlock_of_Firetop_Mountain#add-a-new-language), which has the same tools with English names. The steps below are for this repository.
 
 The same tools work for other languages. You need Python 3.10+, the .NET 8 SDK and an **unmodified** copy of the game that has been run at least once.
 
